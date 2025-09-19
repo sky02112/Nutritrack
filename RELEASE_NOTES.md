@@ -3,7 +3,7 @@
 ## 📱 Download & Install
 
 ### Android APK
-- **Direct Download**: [NutriTrack-v1.0.0.apk](./NutriTrack-v1.0.0.apk) (71.8 MB)
+- **Download**: NutriTrack-v1.0.0.apk (71.8 MB) - Available in release assets below
 - **EAS Build**: [View Build Details](https://expo.dev/accounts/pbtosloc/projects/nutritrack/builds/cfddbd8e-0b4f-42a0-ab43-3579bf94dc97)
 - **Installation**: Enable "Install from unknown sources" on Android
 
@@ -104,3 +104,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Built with ❤️ using React Native, Expo, and Firebase**
+
